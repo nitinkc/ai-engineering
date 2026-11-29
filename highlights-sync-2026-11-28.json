@@ -1,0 +1,5579 @@
+{
+  "format": "aifs-highlights",
+  "schemaVersion": 2,
+  "exportedAt": "2026-11-29T05:02:15.077Z",
+  "pages": {
+    "phases/00-setup-and-tooling/01-dev-environment": {
+      "kind": "lesson",
+      "title": "Dev Environment",
+      "url": "lesson.html?path=phases%2F00-setup-and-tooling%2F01-dev-environment",
+      "items": [
+        {
+          "id": "hmw7hqvald3mite",
+          "lang": "en",
+          "color": "pink",
+          "note": "",
+          "quote": {
+            "exact": "There is no CUDA on a Mac",
+            "prefix": " / Apple Silicon (M1/M2/M3/M4): ",
+            "suffix": " — that's expected, not a failur"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4776,
+            "end": 4801,
+            "length": 9962
+          },
+          "section": "step-6-gpu-setup-if-you-have-one",
+          "sectionTitle": "Step 6: GPU Setup (If You Have One)",
+          "sectionIndex": 10,
+          "sectionOffset": 0.259,
+          "sectionSpan": 0.028,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794121715181,
+          "updatedAt": 1794121715181
+        }
+      ]
+    },
+    "phases/00-setup-and-tooling/06-python-environments": {
+      "kind": "lesson",
+      "title": "Python Environments",
+      "url": "lesson.html?path=phases%2F00-setup-and-tooling%2F06-python-environments",
+      "items": [
+        {
+          "id": "hmw7eupturrj1jd",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Every Python project should have a pyproject.toml",
+            "prefix": "s course. pyproject.toml Basics ",
+            "suffix": ". It replaces setup.py, setup.cf"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5148,
+            "end": 5197,
+            "length": 11261
+          },
+          "section": "pyproject-toml-basics",
+          "sectionTitle": "pyproject.toml Basics",
+          "sectionIndex": 9,
+          "sectionOffset": 0.037,
+          "sectionSpan": 0.083,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794116855874,
+          "updatedAt": 1794116855874
+        }
+      ]
+    },
+    "phases/00-setup-and-tooling/09-data-management": {
+      "kind": "lesson",
+      "title": "Data Management",
+      "url": "lesson.html?path=phases%2F00-setup-and-tooling%2F09-data-management",
+      "items": [
+        {
+          "id": "hmw7gujbzw9r2o6",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The Hugging Face datasets library is the standard way to load data for AI work.",
+            "prefix": "l / test Your Training Pipeline ",
+            "suffix": " It handles downloading, caching"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1961,
+            "end": 2040,
+            "length": 11273
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.263,
+          "sectionSpan": 0.099,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794120206687,
+          "updatedAt": 1794120206687
+        },
+        {
+          "id": "hmw7gxsc8cavd9s",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Analytics, columnar queries",
+            "prefix": " nested data Parquet Small Fast ",
+            "suffix": " Arrow Small Fastest In-memory p"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3811,
+            "end": 3838,
+            "length": 11273
+          },
+          "section": "step-4-dataset-formats",
+          "sectionTitle": "Step 4: Dataset formats",
+          "sectionIndex": 8,
+          "sectionOffset": 0.678,
+          "sectionSpan": 0.039,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794120358328,
+          "updatedAt": 1794120358328
+        }
+      ]
+    },
+    "phases/01-math-foundations/01-linear-algebra-intuition": {
+      "kind": "lesson",
+      "title": "Linear Algebra Intuition",
+      "url": "lesson.html?path=phases%2F01-math-foundations%2F01-linear-algebra-intuition",
+      "items": [
+        {
+          "id": "hmw5uqir9iy24ba",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "A vector is just a list of numbers",
+            "prefix": "ors Are Points (and Directions) ",
+            "suffix": ". But those numbers mean somethi"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1872,
+            "end": 1906,
+            "length": 19870
+          },
+          "section": "vectors-are-points-and-directions",
+          "sectionTitle": "Vectors Are Points (and Directions)",
+          "sectionIndex": 4,
+          "sectionOffset": 0.072,
+          "sectionSpan": 0.068,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022601589,
+          "updatedAt": 1794022601589
+        },
+        {
+          "id": "hmw5urjwnf4msw9",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "In AI, vectors represent everything:",
+            "prefix": "and points up and to the right. ",
+            "suffix": " A word → a vector of 768 number"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2151,
+            "end": 2187,
+            "length": 19870
+          },
+          "section": "vectors-are-points-and-directions",
+          "sectionTitle": "Vectors Are Points (and Directions)",
+          "sectionIndex": 4,
+          "sectionOffset": 0.629,
+          "sectionSpan": 0.072,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022649735,
+          "updatedAt": 1794022649735
+        },
+        {
+          "id": "hmw5ushykh5a792",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "matrices ARE the model",
+            "prefix": "ation) Point A' Point B' In AI, ",
+            "suffix": ": Neural network weights → matri"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2566,
+            "end": 2588,
+            "length": 19870
+          },
+          "section": "matrices-are-transformations",
+          "sectionTitle": "Matrices Are Transformations",
+          "sectionIndex": 5,
+          "sectionOffset": 0.539,
+          "sectionSpan": 0.052,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022693868,
+          "updatedAt": 1794022693868
+        },
+        {
+          "id": "hmw5utdu02olvpw",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "RAG",
+            "prefix": "es, recommendation systems, and ",
+            "suffix": " work -- find vectors with high "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3251,
+            "end": 3254,
+            "length": 19870
+          },
+          "section": "the-dot-product-measures-similarity",
+          "sectionTitle": "The Dot Product Measures Similarity",
+          "sectionIndex": 6,
+          "sectionOffset": 0.909,
+          "sectionSpan": 0.006,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022735176,
+          "updatedAt": 1794022735176
+        },
+        {
+          "id": "hmw5utgl6utzrw8",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "find vectors with high dot products.",
+            "prefix": "dation systems, and RAG work -- ",
+            "suffix": " Linear Independence Vectors are"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3263,
+            "end": 3299,
+            "length": 19870
+          },
+          "section": "the-dot-product-measures-similarity",
+          "sectionTitle": "The Dot Product Measures Similarity",
+          "sectionIndex": 6,
+          "sectionOffset": 0.931,
+          "sectionSpan": 0.067,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022738746,
+          "updatedAt": 1794022738746
+        },
+        {
+          "id": "hmw5uubpo8oc5s1",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "linearly independent columns",
+            "prefix": "your feature matrix should have ",
+            "suffix": ". If two features are perfectly "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3598,
+            "end": 3626,
+            "length": 19870
+          },
+          "section": "linear-independence",
+          "sectionTitle": "Linear Independence",
+          "sectionIndex": 7,
+          "sectionOffset": 0.252,
+          "sectionSpan": 0.024,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022779084,
+          "updatedAt": 1794022779084
+        },
+        {
+          "id": "hmw5uvlgpg2hdo2",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "f feature_3 = 2*feature_1 + feature_2, adding feature_3 gives the model zero new information",
+            "prefix": "ions of freedom. In a dataset: i",
+            "suffix": ". Worse, it makes the normal equ"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4295,
+            "end": 4387,
+            "length": 19870
+          },
+          "section": "linear-independence",
+          "sectionTitle": "Linear Independence",
+          "sectionIndex": 7,
+          "sectionOffset": 0.841,
+          "sectionSpan": 0.078,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022838377,
+          "updatedAt": 1794022838377
+        },
+        {
+          "id": "hmw5uw1skwktw1h",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The number of basis vectors is the dimension of the space",
+            "prefix": "ors that span the entire space. ",
+            "suffix": ". The standard basis for 3D spac"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4583,
+            "end": 4640,
+            "length": 19870
+          },
+          "section": "basis-and-rank",
+          "sectionTitle": "Basis and Rank",
+          "sectionIndex": 8,
+          "sectionOffset": 0.077,
+          "sectionSpan": 0.044,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022859540,
+          "updatedAt": 1794022859540
+        }
+      ]
+    },
+    "phases/01-math-foundations/04-calculus-for-ml": {
+      "kind": "lesson",
+      "title": "Calculus for Machine Learning",
+      "url": "lesson.html?path=phases%2F01-math-foundations%2F04-calculus-for-ml",
+      "items": [
+        {
+          "id": "hmw5m36equlxwu7",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Derivatives tell you which way is downhill. That is all a neural network needs to learn.",
+            "prefix": "on complete when you are ready. ",
+            "suffix": " Type: Learn Language: Python Pr"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 417,
+            "end": 505,
+            "length": 24592
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.404,
+          "sectionSpan": 0.092,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008075570,
+          "updatedAt": 1794008075570
+        },
+        {
+          "id": "hmw5m4atz1t3c10",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "With derivatives, you know exactly how each weight affects the error.",
+            "prefix": "hanges and hoping for the best. ",
+            "suffix": " You turn every knob the right w"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1315,
+            "end": 1384,
+            "length": 24592
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.339,
+          "sectionSpan": 0.071,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008127959,
+          "updatedAt": 1794008127959
+        },
+        {
+          "id": "hmw5m5enqrbi3xx",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "the rate of change",
+            "prefix": "rivative? A derivative measures ",
+            "suffix": ". For a function y = f(x) , the "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2011,
+            "end": 2029,
+            "length": 24592
+          },
+          "section": "what-is-a-derivative",
+          "sectionTitle": "What is a derivative?",
+          "sectionIndex": 4,
+          "sectionOffset": 0.063,
+          "sectionSpan": 0.026,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008179574,
+          "updatedAt": 1794008202365
+        },
+        {
+          "id": "hmw5m5sc3blgk4d",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "the slope of the tangent line",
+            "prefix": "eometrically, the derivative is ",
+            "suffix": " at a point. f(x) = x^2 : x f(x)"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2179,
+            "end": 2208,
+            "length": 24592
+          },
+          "section": "what-is-a-derivative",
+          "sectionTitle": "What is a derivative?",
+          "sectionIndex": 4,
+          "sectionOffset": 0.303,
+          "sectionSpan": 0.041,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008197299,
+          "updatedAt": 1794008197299
+        },
+        {
+          "id": "hmw5m75u361qs55",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "partial derivative holds all variables constant except one",
+            "prefix": "ends on thousands of weights. A ",
+            "suffix": ", then takes the derivative with"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2800,
+            "end": 2858,
+            "length": 24592
+          },
+          "section": "partial-derivatives-one-variable-at-a-time",
+          "sectionTitle": "Partial derivatives: one variable at a time",
+          "sectionIndex": 5,
+          "sectionOffset": 0.231,
+          "sectionSpan": 0.1,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008261451,
+          "updatedAt": 1794008261451
+        },
+        {
+          "id": "hmw5m8815pukgin",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The gradient: vector of all partial derivatives",
+            "prefix": "ight, how does the loss change? ",
+            "suffix": " The gradient collects every par"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3246,
+            "end": 3293,
+            "length": 24592
+          },
+          "section": "the-gradient-vector-of-all-partial-derivatives",
+          "sectionTitle": "The gradient: vector of all partial derivatives",
+          "sectionIndex": 6,
+          "sectionOffset": 0,
+          "sectionSpan": 0.06,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008310953,
+          "updatedAt": 1794008310953
+        },
+        {
+          "id": "hmw5m9mhg4ahz0r",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "The gradient points in the direction of steepest ascent",
+            "prefix": "\\partial f}{\\partial z} \\right] ",
+            "suffix": ". To minimize a function, go in "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3521,
+            "end": 3576,
+            "length": 24592
+          },
+          "section": "the-gradient-vector-of-all-partial-derivatives",
+          "sectionTitle": "The gradient: vector of all partial derivatives",
+          "sectionIndex": 6,
+          "sectionOffset": 0.349,
+          "sectionSpan": 0.07,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008376340,
+          "updatedAt": 1794008380710
+        },
+        {
+          "id": "hmw5mdfg0svt4z0",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "h = 0.0001 works well in practice",
+            "prefix": "- h) ----------------------- 2h ",
+            "suffix": " Numerical derivatives are slowe"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5440,
+            "end": 5473,
+            "length": 24592
+          },
+          "section": "numerical-vs-analytical-derivatives",
+          "sectionTitle": "Numerical vs analytical derivatives",
+          "sectionIndex": 8,
+          "sectionOffset": 0.546,
+          "sectionSpan": 0.047,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008553840,
+          "updatedAt": 1794008553840
+        },
+        {
+          "id": "hmw5mdxezv1evhg",
+          "lang": "en",
+          "color": "pink",
+          "note": "",
+          "quote": {
+            "exact": "Numerical derivatives are slower but work for any function.",
+            "prefix": "= 0.0001 works well in practice ",
+            "suffix": " Analytical derivatives are fast"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5474,
+            "end": 5533,
+            "length": 24592
+          },
+          "section": "numerical-vs-analytical-derivatives",
+          "sectionTitle": "Numerical vs analytical derivatives",
+          "sectionIndex": 8,
+          "sectionOffset": 0.595,
+          "sectionSpan": 0.084,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008577131,
+          "updatedAt": 1794008577131
+        },
+        {
+          "id": "hmw5me9lbbu7t1m",
+          "lang": "en",
+          "color": "pink",
+          "note": "",
+          "quote": {
+            "exact": "Neural network frameworks use a third approach: automatic differentiation, which computes exact derivatives mechanically",
+            "prefix": "uire you to derive the formula. ",
+            "suffix": ". You will see that in Phase 3. "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5605,
+            "end": 5725,
+            "length": 24592
+          },
+          "section": "numerical-vs-analytical-derivatives",
+          "sectionTitle": "Numerical vs analytical derivatives",
+          "sectionIndex": 8,
+          "sectionOffset": 0.783,
+          "sectionSpan": 0.172,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008592911,
+          "updatedAt": 1794008592911
+        },
+        {
+          "id": "hmw5mh34hxzbqxx",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Backpropagation is the chain rule applied repeatedly from output to input. That is the entire algorithm",
+            "prefix": "> linear -> activation -> loss. ",
+            "suffix": ". The Hessian Matrix The gradien"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7014,
+            "end": 7117,
+            "length": 24592
+          },
+          "section": "the-chain-rule",
+          "sectionTitle": "The chain rule",
+          "sectionIndex": 10,
+          "sectionOffset": 0.774,
+          "sectionSpan": 0.222,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008724497,
+          "updatedAt": 1794008724497
+        },
+        {
+          "id": "hmw5mhfldtksf2m",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The Hessian tells you the curvature",
+            "prefix": "e gradient tells you the slope. ",
+            "suffix": ". The Hessian is the matrix of s"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7172,
+            "end": 7207,
+            "length": 24592
+          },
+          "section": "the-hessian-matrix",
+          "sectionTitle": "The Hessian Matrix",
+          "sectionIndex": 11,
+          "sectionOffset": 0.021,
+          "sectionSpan": 0.014,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008740657,
+          "updatedAt": 1794008740657
+        },
+        {
+          "id": "hmw5mhr1lipsmb5",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "The Hessian is the matrix of second-order partial derivatives",
+            "prefix": "essian tells you the curvature. ",
+            "suffix": ". For a function f(x_1, x_2, \\ld"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7209,
+            "end": 7270,
+            "length": 24592
+          },
+          "section": "the-hessian-matrix",
+          "sectionTitle": "The Hessian Matrix",
+          "sectionIndex": 11,
+          "sectionOffset": 0.035,
+          "sectionSpan": 0.024,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008755497,
+          "updatedAt": 1794008755497
+        },
+        {
+          "id": "hmw5ml1m5ispqit",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "for a neural network with N parameters, the Hessian is N \\times N",
+            "prefix": "ns get larger steps. The catch: ",
+            "suffix": " . A model with 1 million parame"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8883,
+            "end": 8948,
+            "length": 24592
+          },
+          "section": "the-hessian-matrix",
+          "sectionTitle": "The Hessian Matrix",
+          "sectionIndex": 11,
+          "sectionOffset": 0.695,
+          "sectionSpan": 0.026,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008909165,
+          "updatedAt": 1794008909165
+        },
+        {
+          "id": "hmw5mlz5y0hlkl1",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Adam is the default optimizer for deep learning.",
+            "prefix": "N^2) per step Fast In practice, ",
+            "suffix": " It approximates second-order in"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9489,
+            "end": 9537,
+            "length": 24592
+          },
+          "section": "the-hessian-matrix",
+          "sectionTitle": "The Hessian Matrix",
+          "sectionIndex": 11,
+          "sectionOffset": 0.934,
+          "sectionSpan": 0.019,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794008952646,
+          "updatedAt": 1794008952646
+        },
+        {
+          "id": "hmw5mnmdkr06qjc",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "First-order Taylor = gradient descent.",
+            "prefix": "hy Taylor series matter for ML: ",
+            "suffix": " When you use f(x + h) \\approx f"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9960,
+            "end": 9998,
+            "length": 24592
+          },
+          "section": "taylor-series-approximation",
+          "sectionTitle": "Taylor Series Approximation",
+          "sectionIndex": 12,
+          "sectionOffset": 0.226,
+          "sectionSpan": 0.028,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794009029384,
+          "updatedAt": 1794009031334
+        },
+        {
+          "id": "hmw5mo3x6fwk476",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Second-order Taylor = Newton's method.",
+            "prefix": "se h = -\\text{lr} \\cdot f'(x) . ",
+            "suffix": " Using f(x + h) \\approx f(x) + f"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10169,
+            "end": 10207,
+            "length": 24592
+          },
+          "section": "taylor-series-approximation",
+          "sectionTitle": "Taylor Series Approximation",
+          "sectionIndex": 12,
+          "sectionOffset": 0.383,
+          "sectionSpan": 0.028,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794009052122,
+          "updatedAt": 1794009052122
+        },
+        {
+          "id": "hmw5mphjhzochrm",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "the minimum of that approximation",
+            "prefix": "unction locally and stepping to ",
+            "suffix": ". Integrals in ML Derivatives te"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10960,
+            "end": 10993,
+            "length": 24592
+          },
+          "section": "taylor-series-approximation",
+          "sectionTitle": "Taylor Series Approximation",
+          "sectionIndex": 12,
+          "sectionOffset": 0.974,
+          "sectionSpan": 0.025,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794009116429,
+          "updatedAt": 1794009116429
+        },
+        {
+          "id": "hmw5mprsc6d6s2p",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "Integrals compute accumulations -- area under a curve",
+            "prefix": "tives tell you rates of change. ",
+            "suffix": ". In ML, you rarely compute inte"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 11049,
+            "end": 11102,
+            "length": 24592
+          },
+          "section": "integrals-in-ml",
+          "sectionTitle": "Integrals in ML",
+          "sectionIndex": 13,
+          "sectionOffset": 0.038,
+          "sectionSpan": 0.037,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794009129708,
+          "updatedAt": 1794009133421
+        },
+        {
+          "id": "hmw5mtpmtaicxet",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "This is all backpropagation is: the chain rule applied systematically through a computation graph, from output to inputs.",
+            "prefix": "ions (multivariate chain rule). ",
+            "suffix": " The Jacobian matrix When a func"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 13223,
+            "end": 13344,
+            "length": 24592
+          },
+          "section": "multivariable-chain-rule-in-a-computation-graph",
+          "sectionTitle": "Multivariable Chain Rule in a Computation Graph",
+          "sectionIndex": 14,
+          "sectionOffset": 0.868,
+          "sectionSpan": 0.131,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794009313541,
+          "updatedAt": 1794009313541
+        },
+        {
+          "id": "hmw5mvfsk6md3tc",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The gradient flows backward through the transpose of this matrix",
+            "prefix": " , its Jacobian is m \\times n . ",
+            "suffix": ". Why this matters for neural ne"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 14157,
+            "end": 14221,
+            "length": 24592
+          },
+          "section": "the-jacobian-matrix",
+          "sectionTitle": "The Jacobian matrix",
+          "sectionIndex": 15,
+          "sectionOffset": 0.925,
+          "sectionSpan": 0.073,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794009394100,
+          "updatedAt": 1794009394100
+        }
+      ]
+    },
+    "phases/01-math-foundations/06-probability-and-distributions": {
+      "kind": "lesson",
+      "title": "Probability and Distributions",
+      "url": "lesson.html?path=phases%2F01-math-foundations%2F06-probability-and-distributions",
+      "items": [
+        {
+          "id": "hmw5uo4fatz9bxt",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Probability is the language AI uses to express uncertainty.",
+            "prefix": "on complete when you are ready. ",
+            "suffix": " Type: Learn Language: Python Pr"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 417,
+            "end": 476,
+            "length": 18767
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.41,
+          "sectionSpan": 0.063,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794022489702,
+          "updatedAt": 1794022489702
+        }
+      ]
+    },
+    "phases/02-ml-fundamentals/01-what-is-machine-learning": {
+      "kind": "lesson",
+      "title": "What Is Machine Learning",
+      "url": "lesson.html?path=phases%2F02-ml-fundamentals%2F01-what-is-machine-learning",
+      "items": [
+        {
+          "id": "hmw5v1rxznwcwn9",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Most of what you will build in practice uses supervised learning. Unsupervised learning is common for preprocessing and exploration. Reinforcement learning powers game AI, robotics, and RLHF for language models.",
+            "prefix": " -0.01 for each second wasted.\" ",
+            "suffix": " Beyond the Big Three The three "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4126,
+            "end": 4337,
+            "length": 21302
+          },
+          "section": "the-three-types-of-machine-learning",
+          "sectionTitle": "The Three Types of Machine Learning",
+          "sectionIndex": 5,
+          "sectionOffset": 0.83,
+          "sectionSpan": 0.17,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794023126711,
+          "updatedAt": 1794023126711
+        }
+      ]
+    },
+    "phases/06-speech-and-audio/01-audio-fundamentals": {
+      "kind": "lesson",
+      "title": "Audio Fundamentals — Waveforms, Sampling, Fourier Transform",
+      "url": "lesson.html?path=phases%2F06-speech-and-audio%2F01-audio-fundamentals",
+      "items": [
+        {
+          "id": "hmwbd340t6swyau",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Waveforms are the raw signal",
+            "prefix": "on complete when you are ready. ",
+            "suffix": ". Spectrograms are the represent"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 447,
+            "end": 475,
+            "length": 8812
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.521,
+          "sectionSpan": 0.038,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794355752989,
+          "updatedAt": 1794355752989
+        },
+        {
+          "id": "hmwbd39w1wew0op",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Mel features are the ML-friendly form",
+            "prefix": "rograms are the representation. ",
+            "suffix": ". Every modern ASR and TTS pipel"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 514,
+            "end": 551,
+            "length": 8812
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.611,
+          "sectionSpan": 0.05,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794355760593,
+          "updatedAt": 1794355760593
+        },
+        {
+          "id": "hmwbbd6qbirx35n",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "pressure-vs-time signal",
+            "prefix": "Problem A microphone produces a ",
+            "suffix": ". Your neural net consumes tenso"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 839,
+            "end": 862,
+            "length": 8812
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.054,
+          "sectionSpan": 0.035,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794352863827,
+          "updatedAt": 1794352863827
+        },
+        {
+          "id": "hmwbbdc6m9qhru8",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "neural net consumes tensors",
+            "prefix": "a pressure-vs-time signal. Your ",
+            "suffix": ". Between them sits a stack of c"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 869,
+            "end": 896,
+            "length": 8812
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.1,
+          "sectionSpan": 0.041,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794352870894,
+          "updatedAt": 1794352870894
+        },
+        {
+          "id": "hmwbbdwyfhgryr5",
+          "lang": "en",
+          "color": "pink",
+          "note": "",
+          "quote": {
+            "exact": "Every bug in speech systems traces back to one of three questions:",
+            "prefix": "rophone instead of the speaker. ",
+            "suffix": " What sample rate was the data r"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1120,
+            "end": 1186,
+            "length": 8812
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.479,
+          "sectionSpan": 0.1,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794352897815,
+          "updatedAt": 1794352897815
+        },
+        {
+          "id": "hmwbbe99tma8mni",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "A one-dimensional array of floats in [-1.0, 1.0].",
+            "prefix": "uency bins visualized Waveform. ",
+            "suffix": " Indexed by sample number. To co"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1543,
+            "end": 1592,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.029,
+          "sectionSpan": 0.018,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794352913777,
+          "updatedAt": 1794352913777
+        },
+        {
+          "id": "hmwbbeuelub68xk",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Energy above Nyquist gets aliased",
+            "prefix": "ndary is the Nyquist frequency. ",
+            "suffix": " — folded down into lower freque"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2298,
+            "end": 2331,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.312,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794352941165,
+          "updatedAt": 1794352941165
+        },
+        {
+          "id": "hmwbbff317du7vq",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "the universal exchange format",
+            "prefix": "signed int16, range ±32,767) is ",
+            "suffix": ". 24-bit for music, 32-bit float"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2495,
+            "end": 2524,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.386,
+          "sectionSpan": 0.011,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794352967965,
+          "updatedAt": 1794352967965
+        },
+        {
+          "id": "hmwbdfpufje87e9",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Discrete Fourier Transform (DFT)",
+            "prefix": "s at different frequencies. The ",
+            "suffix": " computes, for N samples, N comp"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2738,
+            "end": 2770,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.477,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794356341143,
+          "updatedAt": 1794356341143
+        },
+        {
+          "id": "hmwbbgjpb1jrvi8",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Magnitude is amplitude at that frequency, angle is phase.",
+            "prefix": "aps to frequency k · sr / N Hz. ",
+            "suffix": " X[k] = \\sum_{n=0}^{N-1} x[n] \\,"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2883,
+            "end": 2940,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.531,
+          "sectionSpan": 0.021,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794353020607,
+          "updatedAt": 1794353020607
+        },
+        {
+          "id": "hmwbbh1y4c00ipb",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Every audio library uses FFT under the hood.",
+            "prefix": "the DFT when N is a power of 2. ",
+            "suffix": " A 1024-sample FFT at 16 kHz giv"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3330,
+            "end": 3374,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.699,
+          "sectionSpan": 0.016,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794353044252,
+          "updatedAt": 1794353044252
+        },
+        {
+          "id": "hmwbd9uej7ug8ke",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "We chop it into overlapping frames (typically 25 ms with 10 ms hop)",
+            "prefix": ". We do not FFT an entire clip. ",
+            "suffix": ", multiply each frame by a windo"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3523,
+            "end": 3590,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.771,
+          "sectionSpan": 0.025,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794356067115,
+          "updatedAt": 1794356067115
+        },
+        {
+          "id": "hmwbda0owdyovjn",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "FFT each frame.",
+            "prefix": "kill edge discontinuities, then ",
+            "suffix": " This is the Short-Time Fourier "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3684,
+            "end": 3699,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.831,
+          "sectionSpan": 0.006,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794356075264,
+          "updatedAt": 1794356075264
+        },
+        {
+          "id": "hmwbdac7lo24sr8",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Short-Time Fourier Transform (STFT)",
+            "prefix": "hen FFT each frame. This is the ",
+            "suffix": ". Lesson 02 picks up from here. "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3712,
+            "end": 3747,
+            "length": 8812
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.842,
+          "sectionSpan": 0.013,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794356090193,
+          "updatedAt": 1794356090193
+        }
+      ]
+    },
+    "phases/06-speech-and-audio/02-spectrograms-mel-features": {
+      "kind": "lesson",
+      "title": "Spectrograms, Mel Scale & Audio Features",
+      "url": "lesson.html?path=phases%2F06-speech-and-audio%2F02-spectrograms-mel-features",
+      "items": [
+        {
+          "id": "hmwbdwlgyc6xo1a",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Neural nets",
+            "prefix": "on complete when you are ready. ",
+            "suffix": " do not consume raw waveforms we"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 428,
+            "end": 439,
+            "length": 9504
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.555,
+          "sectionSpan": 0.016,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357128626,
+          "updatedAt": 1794357128626
+        },
+        {
+          "id": "hmwbdwj5ecac4lg",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "consume mel spectrograms even better",
+            "prefix": "They consume spectrograms. They ",
+            "suffix": ". Every ASR, TTS, and audio clas"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 507,
+            "end": 543,
+            "length": 9504
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.669,
+          "sectionSpan": 0.052,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357125618,
+          "updatedAt": 1794357125618
+        },
+        {
+          "id": "hmwbdxhuo3fjo93",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The raw waveform has the information but in a form the model cannot easily extract",
+            "prefix": "dog barking\" or \"the word cat\". ",
+            "suffix": ". Two identical phonemes spoken "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 898,
+            "end": 980,
+            "length": 9504
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.188,
+          "sectionSpan": 0.096,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357170592,
+          "updatedAt": 1794357170592
+        },
+        {
+          "id": "hmwbe0ih8gz5ctx",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "It collapses the temporal detail",
+            "prefix": "ples. A spectrogram fixes this. ",
+            "suffix": " where human perception ignores "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1090,
+            "end": 1122,
+            "length": 9504
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.414,
+          "sectionSpan": 0.038,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357311372,
+          "updatedAt": 1794357311372
+        },
+        {
+          "id": "hmwbe0v2xy54e6h",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Humans perceive pitch logarithmically",
+            "prefix": " Mel spectrograms push further. ",
+            "suffix": ": 100 Hz vs 200 Hz sounds \"the s"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1329,
+            "end": 1366,
+            "length": 9504
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.694,
+          "sectionSpan": 0.043,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357327705,
+          "updatedAt": 1794357327705
+        },
+        {
+          "id": "hmwbe1g1fzm3laa",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "A mel-scaled spectrogram is the single most important feature in speech ML from 2010 through 2026.",
+            "prefix": "ps the frequency axis to match. ",
+            "suffix": " The Concept !Waveform to STFT t"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1490,
+            "end": 1588,
+            "length": 9504
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.884,
+          "sectionSpan": 0.115,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357354867,
+          "updatedAt": 1794357354867
+        },
+        {
+          "id": "hmwbe36e5cpkdv3",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Log-magnitude.",
+            "prefix": "ins). That is your spectrogram. ",
+            "suffix": " Raw magnitudes span 5-6 orders "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2026,
+            "end": 2040,
+            "length": 9504
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.209,
+          "sectionSpan": 0.007,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357435677,
+          "updatedAt": 1794357435677
+        },
+        {
+          "id": "hmwbe3ghbc4v1lk",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Every production pipeline uses log-magnitude, not raw magnitude.",
+            "prefix": "|X|) to compress dynamic range. ",
+            "suffix": " Mel scale. Frequency f in Hz ma"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2153,
+            "end": 2217,
+            "length": 9504
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.27,
+          "sectionSpan": 0.031,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357448751,
+          "updatedAt": 1794357448751
+        },
+        {
+          "id": "hmwbe3ukyll0x49",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "80 mel bins covering 0–8 kHz is the standard ASR input.",
+            "prefix": " and roughly logarithmic above. ",
+            "suffix": " Mel filterbank. A set of triang"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2377,
+            "end": 2432,
+            "length": 9504
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.378,
+          "sectionSpan": 0.026,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357467026,
+          "updatedAt": 1794357467026
+        },
+        {
+          "id": "hmwbe4eakdv35lh",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Each filter is a weighted sum of adjacent FFT bins. Multiplying the STFT magnitude by the filterbank matrix gives the mel spectrogram in one matmul.",
+            "prefix": "paced equally on the mel scale. ",
+            "suffix": " Log-mel spectrogram. log(mel_sp"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2510,
+            "end": 2658,
+            "length": 9504
+          },
+          "section": "the-concept",
+          "sectionTitle": "The Concept",
+          "sectionIndex": 3,
+          "sectionOffset": 0.442,
+          "sectionSpan": 0.071,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357492572,
+          "updatedAt": 1794357492572
+        },
+        {
+          "id": "hmwbe7vtvxt8dpq",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Apply DCT to each log-mel frame, keep the first 13 coefficients.",
+            "prefix": "(N)) for k in range(n_coeffs) ] ",
+            "suffix": " That is your MFCC matrix. The f"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5832,
+            "end": 5896,
+            "length": 9504
+          },
+          "section": "step-6-mfccs",
+          "sectionTitle": "Step 6: MFCCs",
+          "sectionIndex": 10,
+          "sectionOffset": 0.502,
+          "sectionSpan": 0.198,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357655267,
+          "updatedAt": 1794357655267
+        },
+        {
+          "id": "hmwbebd3qup8b24",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Rule of thumb: if you are not working on music, start with 80 log-mels. The burden of proof is on any deviation.",
+            "prefix": "tting 40 MFCCs for tiny devices ",
+            "suffix": " Pitfalls that still ship in 202"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6439,
+            "end": 6551,
+            "length": 9504
+          },
+          "section": "use-it",
+          "sectionTitle": "Use It",
+          "sectionIndex": 11,
+          "sectionOffset": 0.798,
+          "sectionSpan": 0.2,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794357817622,
+          "updatedAt": 1794357817622
+        }
+      ]
+    },
+    "phases/06-speech-and-audio/03-audio-classification": {
+      "kind": "lesson",
+      "title": "Audio Classification — From k-NN on MFCCs to AST and BEATs",
+      "url": "lesson.html?path=phases%2F06-speech-and-audio%2F03-audio-classification",
+      "items": [
+        {
+          "id": "hmwbefg9ay9dvrx",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "audio classification,",
+            "prefix": "door, babble). All of these are ",
+            "suffix": " and in 2026 the baseline archit"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1060,
+            "end": 1081,
+            "length": 9172
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.382,
+          "sectionSpan": 0.031,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794358008334,
+          "updatedAt": 1794358008334
+        },
+        {
+          "id": "hmwbeftmrqpthw8",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "log-mel → CNN or Transformer → softmax",
+            "prefix": "aseline architecture is mature: ",
+            "suffix": ". The core difficulty is not the"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1131,
+            "end": 1169,
+            "length": 9172
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.488,
+          "sectionSpan": 0.057,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794358025667,
+          "updatedAt": 1794358025667
+        },
+        {
+          "id": "hmwbegb3xawgz2s",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Audio datasets have brutal class imbalance, strong domain shift (clean vs noisy),",
+            "prefix": "is not the network. It is data. ",
+            "suffix": " and label noise (who decided \"u"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1223,
+            "end": 1304,
+            "length": 9172
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.625,
+          "sectionSpan": 0.121,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794358048317,
+          "updatedAt": 1794358048317
+        },
+        {
+          "id": "hmwbegkpr71l03t",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The 80% of the problem is curation, augmentation, and evaluation, not swapping CNN for Transformer.",
+            "prefix": "abble\" vs \"restaurant noise\"?). ",
+            "suffix": " The Concept !Audio classificati"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1374,
+            "end": 1473,
+            "length": 9172
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.851,
+          "sectionSpan": 0.148,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794358060767,
+          "updatedAt": 1794358060767
+        }
+      ]
+    },
+    "phases/06-speech-and-audio/04-speech-recognition-asr": {
+      "kind": "lesson",
+      "title": "Speech Recognition (ASR) — CTC, RNN-T, Attention",
+      "url": "lesson.html?path=phases%2F06-speech-and-audio%2F04-speech-recognition-asr",
+      "items": [
+        {
+          "id": "hmwbfkors5ffleu",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Speech recognition is audio classification at every timestep,",
+            "prefix": "on complete when you are ready. ",
+            "suffix": " glued together by a sequence mo"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 436,
+            "end": 497,
+            "length": 9531
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.509,
+          "sectionSpan": 0.08,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794359932264,
+          "updatedAt": 1794359932264
+        },
+        {
+          "id": "hmwbflbidh74s4i",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "glued together by a sequence model that knows English and silence.",
+            "prefix": "assification at every timestep, ",
+            "suffix": " CTC, RNN-T, and attention are t"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 498,
+            "end": 564,
+            "length": 9531
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.591,
+          "sectionSpan": 0.087,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794359961733,
+          "updatedAt": 1794359961733
+        },
+        {
+          "id": "hmwbfocuz1oob0w",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "CTC (Connectionist Temporal Classification)",
+            "prefix": " Three formulations solve this: ",
+            "suffix": ". Emit per-frame token probabili"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1189,
+            "end": 1232,
+            "length": 9531
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.345,
+          "sectionSpan": 0.039,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794360103451,
+          "updatedAt": 1794360103451
+        },
+        {
+          "id": "hmwbfolqk22beun",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "RNN-T (Recurrent Neural Network Transducer).",
+            "prefix": "fast. Used by wav2vec 2.0, MMS. ",
+            "suffix": " Joint network predicts next tok"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1392,
+            "end": 1436,
+            "length": 9531
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.529,
+          "sectionSpan": 0.04,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794360114956,
+          "updatedAt": 1794360114956
+        },
+        {
+          "id": "hmwbfpx1ofgqxfp",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "In 2026, SOTA WER on LibriSpeech test-clean is 1.4% (Parakeet-TDT-1.1B, NVIDIA)",
+            "prefix": ". Used by Whisper, SeamlessM4T. ",
+            "suffix": " and 1.58% (Whisper-Large-v3-tur"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1732,
+            "end": 1811,
+            "length": 9531
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.838,
+          "sectionSpan": 0.072,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794360176268,
+          "updatedAt": 1794360176268
+        }
+      ]
+    },
+    "phases/11-llm-engineering/01-prompt-engineering": {
+      "kind": "lesson",
+      "title": "Prompt Engineering: Techniques & Patterns",
+      "url": "lesson.html?path=phases%2F11-llm-engineering%2F01-prompt-engineering",
+      "items": [
+        {
+          "id": "hmw5vegwt570n5l",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "the model's identity,",
+            "prefix": "ge: the invisible hand. It sets ",
+            "suffix": " behavioral constraints, and out"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4088,
+            "end": 4109,
+            "length": 41884
+          },
+          "section": "anatomy-of-a-prompt",
+          "sectionTitle": "Anatomy of a Prompt",
+          "sectionIndex": 4,
+          "sectionOffset": 0.308,
+          "sectionSpan": 0.016,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794023718941,
+          "updatedAt": 1794023718941
+        },
+        {
+          "id": "hmw5vi4qrr548js",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "But without a good system message, the user message is under-constrained.",
+            "prefix": "eople think of as \"the prompt.\" ",
+            "suffix": " Assistant prefill: the secret w"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4608,
+            "end": 4681,
+            "length": 41884
+          },
+          "section": "anatomy-of-a-prompt",
+          "sectionTitle": "Anatomy of a Prompt",
+          "sectionIndex": 4,
+          "sectionOffset": 0.705,
+          "sectionSpan": 0.056,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794023889795,
+          "updatedAt": 1794023889795
+        },
+        {
+          "id": "hmw5vm3eeb0tmx9",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Assistant prefill: the secret weapon",
+            "prefix": "r message is under-constrained. ",
+            "suffix": ". You can start the assistant's "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4682,
+            "end": 4718,
+            "length": 41884
+          },
+          "section": "anatomy-of-a-prompt",
+          "sectionTitle": "Anatomy of a Prompt",
+          "sectionIndex": 4,
+          "sectionOffset": 0.761,
+          "sectionSpan": 0.027,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024074678,
+          "updatedAt": 1794024074678
+        },
+        {
+          "id": "hmw5vmdu8km12gr",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "\"You are a senior Python developer\" is not a magic spell. It is an activation function.",
+            "prefix": "Why \"You are an expert X\" Works ",
+            "suffix": " LLMs are trained on billions of"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5043,
+            "end": 5130,
+            "length": 41884
+          },
+          "section": "role-prompting-why-you-are-an-expert-x-works",
+          "sectionTitle": "Role Prompting: Why \"You are an expert X\" Works",
+          "sectionIndex": 5,
+          "sectionOffset": 0.038,
+          "sectionSpan": 0.068,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024088208,
+          "updatedAt": 1794024088208
+        },
+        {
+          "id": "hmw5vq36z6p9r34",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "biasing the model's sampling distribution",
+            "prefix": "ay \"You are an expert,\" you are ",
+            "suffix": " toward the expert end of its tr"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5382,
+            "end": 5423,
+            "length": 41884
+          },
+          "section": "role-prompting-why-you-are-an-expert-x-works",
+          "sectionTitle": "Role Prompting: Why \"You are an expert X\" Works",
+          "sectionIndex": 5,
+          "sectionOffset": 0.304,
+          "sectionSpan": 0.032,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024261035,
+          "updatedAt": 1794024261035
+        },
+        {
+          "id": "hmw5vpt5nepm4yo",
+          "lang": "en",
+          "color": "blue",
+          "note": "",
+          "quote": {
+            "exact": "Specific roles outperform generic ones:",
+            "prefix": "xpert end of its training data. ",
+            "suffix": " Role prompt What it activates \""
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5468,
+            "end": 5507,
+            "length": 41884
+          },
+          "section": "role-prompting-why-you-are-an-expert-x-works",
+          "sectionTitle": "Role Prompting: Why \"You are an expert X\" Works",
+          "sectionIndex": 5,
+          "sectionOffset": 0.372,
+          "sectionSpan": 0.031,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024248027,
+          "updatedAt": 1794024248027
+        },
+        {
+          "id": "hmw5vsy73lgi03u",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Three types of constraints",
+            "prefix": "ich often is not what you need. ",
+            "suffix": " that work: Negative constraints"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8464,
+            "end": 8490,
+            "length": 41884
+          },
+          "section": "constraint-specification",
+          "sectionTitle": "Constraint Specification",
+          "sectionIndex": 8,
+          "sectionOffset": 0.146,
+          "sectionSpan": 0.025,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024394527,
+          "updatedAt": 1794024394527
+        },
+        {
+          "id": "hmw5vt1xpg5498f",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Negative constraints",
+            "prefix": "types of constraints that work: ",
+            "suffix": " (\"Do NOT...\"): \"Do NOT include "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8502,
+            "end": 8522,
+            "length": 41884
+          },
+          "section": "constraint-specification",
+          "sectionTitle": "Constraint Specification",
+          "sectionIndex": 8,
+          "sectionOffset": 0.183,
+          "sectionSpan": 0.019,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024399373,
+          "updatedAt": 1794024399373
+        },
+        {
+          "id": "hmw5vt4xg7mpfji",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Positive constraints",
+            "prefix": " it knows what you do not want. ",
+            "suffix": " (\"Always...\"): \"Always cite the"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8811,
+            "end": 8831,
+            "length": 41884
+          },
+          "section": "constraint-specification",
+          "sectionTitle": "Constraint Specification",
+          "sectionIndex": 8,
+          "sectionOffset": 0.481,
+          "sectionSpan": 0.019,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024403252,
+          "updatedAt": 1794024403252
+        },
+        {
+          "id": "hmw5vtd10pmread",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Conditional constraints",
+            "prefix": "l guarantees in every response. ",
+            "suffix": " (\"If X then Y\"): \"If the user a"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9011,
+            "end": 9034,
+            "length": 41884
+          },
+          "section": "constraint-specification",
+          "sectionTitle": "Constraint Specification",
+          "sectionIndex": 8,
+          "sectionOffset": 0.674,
+          "sectionSpan": 0.022,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024413748,
+          "updatedAt": 1794024413748
+        },
+        {
+          "id": "hmw5vu8gvg08ya7",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Temperature controls randomness. It is the single most impactful parameter after the prompt itself.",
+            "prefix": "tputs. Temperature and Sampling ",
+            "suffix": " [diagram v307f0] Temperature Sp"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9373,
+            "end": 9472,
+            "length": 41884
+          },
+          "section": "temperature-and-sampling",
+          "sectionTitle": "Temperature and Sampling",
+          "sectionIndex": 9,
+          "sectionOffset": 0.024,
+          "sectionSpan": 0.096,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024454495,
+          "updatedAt": 1794024454495
+        },
+        {
+          "id": "hmw5vvlkwaoccsd",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "It limits sampling to the smallest set of tokens whose cumulative probability exceeds p",
+            "prefix": "us sampling) is the other knob. ",
+            "suffix": ". Top-p=0.9 means the model only"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10138,
+            "end": 10225,
+            "length": 41884
+          },
+          "section": "temperature-and-sampling",
+          "sectionTitle": "Temperature and Sampling",
+          "sectionIndex": 9,
+          "sectionOffset": 0.764,
+          "sectionSpan": 0.084,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024518144,
+          "updatedAt": 1794024518144
+        },
+        {
+          "id": "hmw5vvzxg5k033w",
+          "lang": "en",
+          "color": "pink",
+          "note": "",
+          "quote": {
+            "exact": "Use temperature OR top-p, not both -- they interact unpredictably.",
+            "prefix": "op 90% of the probability mass. ",
+            "suffix": " Context Windows: What Fits Wher"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10315,
+            "end": 10381,
+            "length": 41884
+          },
+          "section": "temperature-and-sampling",
+          "sectionTitle": "Temperature and Sampling",
+          "sectionIndex": 9,
+          "sectionOffset": 0.935,
+          "sectionSpan": 0.064,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024536740,
+          "updatedAt": 1794024536740
+        },
+        {
+          "id": "hmw5vxzsxiaq6vz",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Context window size matters less than context window usage",
+            "prefix": "kens 32K tokens DeepSeek (open) ",
+            "suffix": ". A 10K token prompt that is 90%"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 11040,
+            "end": 11098,
+            "length": 41884
+          },
+          "section": "context-windows-what-fits-where",
+          "sectionTitle": "Context Windows: What Fits Where",
+          "sectionIndex": 10,
+          "sectionOffset": 0.64,
+          "sectionSpan": 0.056,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024629889,
+          "updatedAt": 1794024629889
+        },
+        {
+          "id": "hmw5vyj7sixgnsf",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "ontext engineering (Lesson 05) is the bigger discipline -- it decides what goes in the window,",
+            "prefix": "to filter through. This is why c",
+            "suffix": " not just how the prompt is word"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 11280,
+            "end": 11374,
+            "length": 41884
+          },
+          "section": "context-windows-what-fits-where",
+          "sectionTitle": "Context Windows: What Fits Where",
+          "sectionIndex": 10,
+          "sectionOffset": 0.874,
+          "sectionSpan": 0.091,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024655048,
+          "updatedAt": 1794024655048
+        },
+        {
+          "id": "hmw5vzihkymrers",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "3. The Meta-Prompt Pattern",
+            "prefix": "y: [one sentence, max 20 words] ",
+            "suffix": " I want you to write a prompt fo"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 11886,
+            "end": 11912,
+            "length": 41884
+          },
+          "section": "prompt-patterns",
+          "sectionTitle": "Prompt Patterns",
+          "sectionIndex": 11,
+          "sectionOffset": 0.202,
+          "sectionSpan": 0.011,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024700760,
+          "updatedAt": 1794024700760
+        },
+        {
+          "id": "hmw5w16r03pp3mk",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Prompt injection:",
+            "prefix": " know the answer. Anti-Patterns ",
+            "suffix": " a user includes instructions in"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 13784,
+            "end": 13801,
+            "length": 41884
+          },
+          "section": "anti-patterns",
+          "sectionTitle": "Anti-Patterns",
+          "sectionIndex": 12,
+          "sectionOffset": 0.013,
+          "sectionSpan": 0.016,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024778860,
+          "updatedAt": 1794024778860
+        },
+        {
+          "id": "hmw5w1xphv5fe85",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Over-constraining:",
+            "prefix": "o mitigation is 100% effective. ",
+            "suffix": " so many rules that the model sp"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 14054,
+            "end": 14072,
+            "length": 41884
+          },
+          "section": "anti-patterns",
+          "sectionTitle": "Anti-Patterns",
+          "sectionIndex": 12,
+          "sectionOffset": 0.27,
+          "sectionSpan": 0.017,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024813797,
+          "updatedAt": 1794024813797
+        },
+        {
+          "id": "hmw5w22phr7g3tc",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Contradictory instructions:",
+            "prefix": "nder 500 tokens for most tasks. ",
+            "suffix": " \"Be concise. Also, be thorough "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 14319,
+            "end": 14346,
+            "length": 41884
+          },
+          "section": "anti-patterns",
+          "sectionTitle": "Anti-Patterns",
+          "sectionIndex": 12,
+          "sectionOffset": 0.522,
+          "sectionSpan": 0.026,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024820277,
+          "updatedAt": 1794024820277
+        },
+        {
+          "id": "hmw5w2jlrqph7bq",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Assuming model-specific behavior",
+            "prefix": "ts for internal contradictions. ",
+            "suffix": ": \"This works in ChatGPT\" does n"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 14541,
+            "end": 14573,
+            "length": 41884
+          },
+          "section": "anti-patterns",
+          "sectionTitle": "Anti-Patterns",
+          "sectionIndex": 12,
+          "sectionOffset": 0.733,
+          "sectionSpan": 0.03,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024842175,
+          "updatedAt": 1794024842175
+        },
+        {
+          "id": "hmw5w2fs2x2pelr",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The real skill is writing prompts that work everywhere.",
+            "prefix": " strengths. Test across models. ",
+            "suffix": " Cross-Model Prompt Design The b"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 14766,
+            "end": 14821,
+            "length": 41884
+          },
+          "section": "anti-patterns",
+          "sectionTitle": "Anti-Patterns",
+          "sectionIndex": 12,
+          "sectionOffset": 0.947,
+          "sectionSpan": 0.052,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024837218,
+          "updatedAt": 1794024837218
+        },
+        {
+          "id": "hmw5w5jkdqqw00g",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Use XML delimiters for structure (all major models handle XML well)",
+            "prefix": "viors that differ across models ",
+            "suffix": " Keep instructions at the start "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 15193,
+            "end": 15260,
+            "length": 41884
+          },
+          "section": "cross-model-prompt-design",
+          "sectionTitle": "Cross-Model Prompt Design",
+          "sectionIndex": 13,
+          "sectionOffset": 0.34,
+          "sectionSpan": 0.061,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024982093,
+          "updatedAt": 1794024982093
+        },
+        {
+          "id": "hmw5w5vltyvtxyk",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Keep instructions at the start and end of the context",
+            "prefix": "l major models handle XML well) ",
+            "suffix": " (lost-in-the-middle affects all"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 15261,
+            "end": 15314,
+            "length": 41884
+          },
+          "section": "cross-model-prompt-design",
+          "sectionTitle": "Cross-Model Prompt Design",
+          "sectionIndex": 13,
+          "sectionOffset": 0.402,
+          "sectionSpan": 0.049,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794024997697,
+          "updatedAt": 1794024997697
+        },
+        {
+          "id": "hmw5w60byvox0uc",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Test with temperature=0 first to isolate prompt quality from sampling randomness",
+            "prefix": "-the-middle affects all models) ",
+            "suffix": " Include 2-3 few-shot examples -"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 15355,
+            "end": 15435,
+            "length": 41884
+          },
+          "section": "cross-model-prompt-design",
+          "sectionTitle": "Cross-Model Prompt Design",
+          "sectionIndex": 13,
+          "sectionOffset": 0.489,
+          "sectionSpan": 0.073,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794025003822,
+          "updatedAt": 1794025003822
+        },
+        {
+          "id": "hmw5wfsb7a286g8",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "LangChain lets you write one prompt template and run it across providers. This is the practical implementation of cross-model prompt design.",
+            "prefix": "aude.invoke(variables).content) ",
+            "suffix": " Ship It This lesson produces tw"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 35503,
+            "end": 35643,
+            "length": 41884
+          },
+          "section": "provider-agnostic-prompt-templates",
+          "sectionTitle": "Provider-Agnostic Prompt Templates",
+          "sectionIndex": 25,
+          "sectionOffset": 0.834,
+          "sectionSpan": 0.165,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794025459987,
+          "updatedAt": 1794025459987
+        }
+      ]
+    },
+    "phases/11-llm-engineering/03-structured-outputs": {
+      "kind": "lesson",
+      "title": "Structured Outputs: JSON, Schema Validation, Constrained Decoding",
+      "url": "lesson.html?path=phases%2F11-llm-engineering%2F03-structured-outputs",
+      "items": [
+        {
+          "id": "hmw5wlgeb8q5qwp",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Your LLM returns a string.",
+            "prefix": "are ready. Focused path context ",
+            "suffix": " Your application needs JSON. Th"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 474,
+            "end": 500,
+            "length": 25143
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.258,
+          "sectionSpan": 0.016,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794025724483,
+          "updatedAt": 1794025724483
+        },
+        {
+          "id": "hmw5wlsgtfb4h7l",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Structured output is the bridge between natural language and typed data",
+            "prefix": "s than any model hallucination. ",
+            "suffix": ". Get it right and your LLM beco"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 605,
+            "end": 676,
+            "length": 25143
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.341,
+          "sectionSpan": 0.045,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794025740125,
+          "updatedAt": 1794025740125
+        },
+        {
+          "id": "hmw5wnfv0nfh000",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "It is a decoding problem",
+            "prefix": "t a prompt engineering problem. ",
+            "suffix": ". The model generates tokens lef"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2653,
+            "end": 2677,
+            "length": 25143
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.491,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794025817100,
+          "updatedAt": 1794025817100
+        },
+        {
+          "id": "hmw5wq3hxded6cl",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "four levels",
+            "prefix": "tured Output Spectrum There are ",
+            "suffix": " of structured output control, e"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3749,
+            "end": 3760,
+            "length": 25143
+          },
+          "section": "the-structured-output-spectrum",
+          "sectionTitle": "The Structured Output Spectrum",
+          "sectionIndex": 4,
+          "sectionOffset": 0.025,
+          "sectionSpan": 0.007,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794025941045,
+          "updatedAt": 1794025941045
+        },
+        {
+          "id": "hmw5x82cg3trslq",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Prompt-based (\"Respond in valid JSON\"):",
+            "prefix": "vel enforcement 100% compliance ",
+            "suffix": " no enforcement. The model usual"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4076,
+            "end": 4115,
+            "length": 25143
+          },
+          "section": "the-structured-output-spectrum",
+          "sectionTitle": "The Structured Output Spectrum",
+          "sectionIndex": 4,
+          "sectionOffset": 0.223,
+          "sectionSpan": 0.024,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794026779360,
+          "updatedAt": 1794026779360
+        },
+        {
+          "id": "hmw5x8bie69b6b8",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "JSON mode",
+            "prefix": "ncated output, wrong structure. ",
+            "suffix": ": the API guarantees the output "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4283,
+            "end": 4292,
+            "length": 25143
+          },
+          "section": "the-structured-output-spectrum",
+          "sectionTitle": "The Structured Output Spectrum",
+          "sectionIndex": 4,
+          "sectionOffset": 0.348,
+          "sectionSpan": 0.005,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794026791238,
+          "updatedAt": 1794026791238
+        },
+        {
+          "id": "hmw5x8pip7zb021",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "But it may not match your expected schema",
+            "prefix": "tput will parse without errors. ",
+            "suffix": " -- extra keys, wrong types, mis"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4441,
+            "end": 4482,
+            "length": 25143
+          },
+          "section": "the-structured-output-spectrum",
+          "sectionTitle": "The Structured Output Spectrum",
+          "sectionIndex": 4,
+          "sectionOffset": 0.444,
+          "sectionSpan": 0.025,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794026809393,
+          "updatedAt": 1794026809393
+        },
+        {
+          "id": "hmw5x95fq6rgz4n",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Schema mode",
+            "prefix": "s, wrong types, missing fields. ",
+            "suffix": ": the API takes a JSON Schema an"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4527,
+            "end": 4538,
+            "length": 25143
+          },
+          "section": "the-structured-output-spectrum",
+          "sectionTitle": "The Structured Output Spectrum",
+          "sectionIndex": 4,
+          "sectionOffset": 0.496,
+          "sectionSpan": 0.007,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794026830022,
+          "updatedAt": 1794026830022
+        },
+        {
+          "id": "hmw5x9pqvjxr8px",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Gemini's response_schema + response_mime_type: \"application/json\".",
+            "prefix": "tool use with input_schema, and ",
+            "suffix": " The output has the exact keys, "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4807,
+            "end": 4873,
+            "length": 25143
+          },
+          "section": "the-structured-output-spectrum",
+          "sectionTitle": "The Structured Output Spectrum",
+          "sectionIndex": 4,
+          "sectionOffset": 0.665,
+          "sectionSpan": 0.04,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794026856343,
+          "updatedAt": 1794026866556
+        },
+        {
+          "id": "hmw5xa7s26jn2l1",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Constrained decoding",
+            "prefix": " and constraints you specified. ",
+            "suffix": ": at each token position during "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4943,
+            "end": 4963,
+            "length": 25143
+          },
+          "section": "the-structured-output-spectrum",
+          "sectionTitle": "The Structured Output Spectrum",
+          "sectionIndex": 4,
+          "sectionOffset": 0.748,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794026879714,
+          "updatedAt": 1794026879714
+        },
+        {
+          "id": "hmw5xbv5beg7yvc",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Schemas handle the hard cases:",
+            "prefix": "t does not match gets rejected. ",
+            "suffix": " nested objects, arrays with typ"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6007,
+            "end": 6037,
+            "length": 25143
+          },
+          "section": "json-schema-the-contract-language",
+          "sectionTitle": "JSON Schema: The Contract Language",
+          "sectionIndex": 5,
+          "sectionOffset": 0.747,
+          "sectionSpan": 0.035,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794026956655,
+          "updatedAt": 1794026956655
+        },
+        {
+          "id": "hmw5xdccujzfxy5",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "define a Pydantic model and it generates the schema for you",
+            "prefix": " write JSON Schema by hand. You ",
+            "suffix": ". from pydantic import BaseModel"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6300,
+            "end": 6359,
+            "length": 25143
+          },
+          "section": "the-pydantic-pattern",
+          "sectionTitle": "The Pydantic Pattern",
+          "sectionIndex": 6,
+          "sectionOffset": 0.148,
+          "sectionSpan": 0.118,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027025614,
+          "updatedAt": 1794027025614
+        },
+        {
+          "id": "hmw5xifnswbzero",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "you define \"tools\" (functions) with typed parameters",
+            "prefix": "model to produce JSON directly, ",
+            "suffix": ". The model outputs a function c"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6856,
+            "end": 6908,
+            "length": 25143
+          },
+          "section": "function-calling-tool-use",
+          "sectionTitle": "Function Calling / Tool Use",
+          "sectionIndex": 7,
+          "sectionOffset": 0.143,
+          "sectionSpan": 0.058,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027263176,
+          "updatedAt": 1794027263176
+        },
+        {
+          "id": "hmw5xjpszehjrrp",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "tool use gives you both the schema selection and the structured output.",
+            "prefix": "e right one based on the input, ",
+            "suffix": " Common Failure Modes Even with "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7556,
+            "end": 7627,
+            "length": 25143
+          },
+          "section": "function-calling-tool-use",
+          "sectionTitle": "Function Calling / Tool Use",
+          "sectionIndex": 7,
+          "sectionOffset": 0.92,
+          "sectionSpan": 0.079,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027322979,
+          "updatedAt": 1794027322979
+        },
+        {
+          "id": "hmw5xk4e3ev1pb4",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "Hallucinated values:",
+            "prefix": "utputs can fail in subtle ways. ",
+            "suffix": " the output matches the schema b"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7723,
+            "end": 7743,
+            "length": 25143
+          },
+          "section": "common-failure-modes",
+          "sectionTitle": "Common Failure Modes",
+          "sectionIndex": 8,
+          "sectionOffset": 0.056,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027341883,
+          "updatedAt": 1794027341883
+        },
+        {
+          "id": "hmw5xk7ue1gie43",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Enum confusion:",
+            "prefix": "is correct, the value is wrong. ",
+            "suffix": " you constrain a field to [\"in_s"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7944,
+            "end": 7959,
+            "length": 25143
+          },
+          "section": "common-failure-modes",
+          "sectionTitle": "Common Failure Modes",
+          "sectionIndex": 8,
+          "sectionOffset": 0.185,
+          "sectionSpan": 0.009,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027346358,
+          "updatedAt": 1794027346358
+        },
+        {
+          "id": "hmw5xkq08v2emfx",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "Nested object depth:",
+            "prefix": "Prompt-based approaches do not. ",
+            "suffix": " deeply nested schemas (4+ level"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8183,
+            "end": 8203,
+            "length": 25143
+          },
+          "section": "common-failure-modes",
+          "sectionTitle": "Common Failure Modes",
+          "sectionIndex": 8,
+          "sectionOffset": 0.326,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027369896,
+          "updatedAt": 1794027369896
+        },
+        {
+          "id": "hmw5xkmu8oqt2ds",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "deeply nested schemas (4+ levels) produce more errors.",
+            "prefix": "es do not. Nested object depth: ",
+            "suffix": " Each level of nesting is anothe"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8204,
+            "end": 8258,
+            "length": 25143
+          },
+          "section": "common-failure-modes",
+          "sectionTitle": "Common Failure Modes",
+          "sectionIndex": 8,
+          "sectionOffset": 0.338,
+          "sectionSpan": 0.032,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027365792,
+          "updatedAt": 1794027365792
+        },
+        {
+          "id": "hmw5xllurmub24o",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Array length: the model may produce too many or too few items in an array. Schemas support minItems and maxItems but not all providers enforce them at the decoding level.",
+            "prefix": "el can lose track of structure. ",
+            "suffix": " Optional field omission: the mo"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8343,
+            "end": 8513,
+            "length": 25143
+          },
+          "section": "common-failure-modes",
+          "sectionTitle": "Common Failure Modes",
+          "sectionIndex": 8,
+          "sectionOffset": 0.419,
+          "sectionSpan": 0.1,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027411171,
+          "updatedAt": 1794027411171
+        },
+        {
+          "id": "hmw5xnyrxkw4a1q",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "a finite-state machine or grammar masks the logits",
+            "prefix": "ses the gap at the token level: ",
+            "suffix": " so any token that would break t"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9070,
+            "end": 9120,
+            "length": 25143
+          },
+          "section": "common-failure-modes",
+          "sectionTitle": "Common Failure Modes",
+          "sectionIndex": 8,
+          "sectionOffset": 0.846,
+          "sectionSpan": 0.029,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794027521229,
+          "updatedAt": 1794027521229
+        }
+      ]
+    },
+    "phases/11-llm-engineering/04-embeddings": {
+      "kind": "lesson",
+      "title": "Embeddings & Vector Representations",
+      "url": "lesson.html?path=phases%2F11-llm-engineering%2F04-embeddings",
+      "items": [
+        {
+          "id": "hmw6kzmyxrwtey6",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "That bridge is an embedding.",
+            "prefix": "ridge between these two worlds. ",
+            "suffix": " If you don't understand embeddi"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 635,
+            "end": 663,
+            "length": 25566
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.388,
+          "sectionSpan": 0.018,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794066696969,
+          "updatedAt": 1794066696969
+        },
+        {
+          "id": "hmw6l0t1di4j0tz",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Human language has dozens of ways to say the same thing.",
+            "prefix": "he vocabulary mismatch problem. ",
+            "suffix": " Keyword search treats each word"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 1983,
+            "end": 2039,
+            "length": 25566
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.27,
+          "sectionSpan": 0.037,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794066751489,
+          "updatedAt": 1794066751489
+        },
+        {
+          "id": "hmw6l2j1ct7nwnq",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "meaning, not spelling, determines similarity",
+            "prefix": " a representation of text where ",
+            "suffix": ". You need a way to place \"my pa"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2236,
+            "end": 2280,
+            "length": 25566
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.439,
+          "sectionSpan": 0.029,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794066831840,
+          "updatedAt": 1794066831840
+        },
+        {
+          "id": "hmw6l5dlcm1tynu",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "dense vector",
+            "prefix": "an Embedding? An embedding is a ",
+            "suffix": " of floating-point numbers that "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3130,
+            "end": 3142,
+            "length": 25566
+          },
+          "section": "what-is-an-embedding",
+          "sectionTitle": "What Is an Embedding?",
+          "sectionIndex": 4,
+          "sectionOffset": 0.082,
+          "sectionSpan": 0.025,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794066964752,
+          "updatedAt": 1794066964752
+        },
+        {
+          "id": "hmw6odcilhm4z7c",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "These numbers encode meaning",
+            "prefix": "numbers depending on the model. ",
+            "suffix": ". You never inspect them directl"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3496,
+            "end": 3524,
+            "length": 25566
+          },
+          "section": "what-is-an-embedding",
+          "sectionTitle": "What Is an Embedding?",
+          "sectionIndex": 4,
+          "sectionOffset": 0.834,
+          "sectionSpan": 0.057,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072375453,
+          "updatedAt": 1794072375453
+        },
+        {
+          "id": "hmw6odwqld8vv0g",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "In 2013, Tomas Mikolov and colleagues at Google published Word2Vec.",
+            "prefix": "them. The Word2Vec Breakthrough ",
+            "suffix": " The core insight: train a neura"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3603,
+            "end": 3670,
+            "length": 25566
+          },
+          "section": "the-word2vec-breakthrough",
+          "sectionTitle": "The Word2Vec Breakthrough",
+          "sectionIndex": 5,
+          "sectionOffset": 0.034,
+          "sectionSpan": 0.087,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072401661,
+          "updatedAt": 1794072401661
+        },
+        {
+          "id": "hmw6of4t1s2zna9",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Vector arithmetic on word embeddings captures semantic relationships",
+            "prefix": "ult: king - man + woman = queen ",
+            "suffix": ". The direction from \"man\" to \"w"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3894,
+            "end": 3962,
+            "length": 25566
+          },
+          "section": "the-word2vec-breakthrough",
+          "sectionTitle": "The Word2Vec Breakthrough",
+          "sectionIndex": 5,
+          "sectionOffset": 0.413,
+          "sectionSpan": 0.089,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072458773,
+          "updatedAt": 1794072458773
+        },
+        {
+          "id": "hmw6ofkcr895kwi",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "geometry could encode meaning",
+            "prefix": " moment the field realized that ",
+            "suffix": ". Word2Vec produced 300-dimensio"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4105,
+            "end": 4134,
+            "length": 25566
+          },
+          "section": "the-word2vec-breakthrough",
+          "sectionTitle": "The Word2Vec Breakthrough",
+          "sectionIndex": 5,
+          "sectionOffset": 0.688,
+          "sectionSpan": 0.038,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072478923,
+          "updatedAt": 1794072478923
+        },
+        {
+          "id": "hmw6ogxsuwxywwm",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Averaging:",
+            "prefix": "ments. Four approaches emerged: ",
+            "suffix": " take the mean of all word vecto"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4511,
+            "end": 4521,
+            "length": 25566
+          },
+          "section": "from-words-to-sentences",
+          "sectionTitle": "From Words to Sentences",
+          "sectionIndex": 6,
+          "sectionOffset": 0.111,
+          "sectionSpan": 0.007,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072543006,
+          "updatedAt": 1794072543006
+        },
+        {
+          "id": "hmw6oh0kyj5kj94",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "CLS token:",
+            "prefix": " dog\" get identical embeddings. ",
+            "suffix": " transformer models (BERT, 2018)"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4714,
+            "end": 4724,
+            "length": 25566
+          },
+          "section": "from-words-to-sentences",
+          "sectionTitle": "From Words to Sentences",
+          "sectionIndex": 6,
+          "sectionOffset": 0.246,
+          "sectionSpan": 0.007,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072546610,
+          "updatedAt": 1794072546610
+        },
+        {
+          "id": "hmw6ohq61zc5b2w",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "but the [CLS] token was trained for next-sentence prediction, not similarity.",
+            "prefix": "re input. Better than averaging ",
+            "suffix": " Contrastive learning: train the"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4852,
+            "end": 4929,
+            "length": 25566
+          },
+          "section": "from-words-to-sentences",
+          "sectionTitle": "From Words to Sentences",
+          "sectionIndex": 6,
+          "sectionOffset": 0.338,
+          "sectionSpan": 0.051,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072579769,
+          "updatedAt": 1794072579769
+        },
+        {
+          "id": "hmw6ohwf9xbg5co",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Contrastive learning:",
+            "prefix": "nce prediction, not similarity. ",
+            "suffix": " train the model explicitly to p"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4930,
+            "end": 4951,
+            "length": 25566
+          },
+          "section": "from-words-to-sentences",
+          "sectionTitle": "From Words to Sentences",
+          "sectionIndex": 6,
+          "sectionOffset": 0.39,
+          "sectionSpan": 0.014,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072587877,
+          "updatedAt": 1794072587877
+        },
+        {
+          "id": "hmw6oibzf6e66tx",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "foundation for modern embedding models.",
+            "prefix": "ed this approach and became the ",
+            "suffix": " Given \"How do I reset my passwo"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5113,
+            "end": 5152,
+            "length": 25566
+          },
+          "section": "from-words-to-sentences",
+          "sectionTitle": "From Words to Sentences",
+          "sectionIndex": 6,
+          "sectionOffset": 0.512,
+          "sectionSpan": 0.026,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072608043,
+          "updatedAt": 1794072608043
+        },
+        {
+          "id": "hmw6oin6ggd1zee",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Instruction-tuned embeddings:",
+            "prefix": " have nearly identical vectors. ",
+            "suffix": " the latest approach. Models lik"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5286,
+            "end": 5315,
+            "length": 25566
+          },
+          "section": "from-words-to-sentences",
+          "sectionTitle": "From Words to Sentences",
+          "sectionIndex": 6,
+          "sectionOffset": 0.627,
+          "sectionSpan": 0.019,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072622552,
+          "updatedAt": 1794072622552
+        },
+        {
+          "id": "hmw6on1a8cfh1hb",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "By 2026, open-weight models (Qwen3-Embedding, BGE-M3) match or beat closed hosted models on most axes.",
+            "prefix": "ummarization. Higher is better. ",
+            "suffix": " Gemini Embedding 2 leads pure r"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6693,
+            "end": 6795,
+            "length": 25566
+          },
+          "section": "modern-embedding-models",
+          "sectionTitle": "Modern Embedding Models",
+          "sectionIndex": 7,
+          "sectionOffset": 0.767,
+          "sectionSpan": 0.092,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072827456,
+          "updatedAt": 1794072827456
+        },
+        {
+          "id": "hmw6ooa9n2o4o4p",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "angle between two vectors",
+            "prefix": "e similarity: the cosine of the ",
+            "suffix": ". Ranges from -1 (opposite) to 1"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7080,
+            "end": 7105,
+            "length": 25566
+          },
+          "section": "similarity-metrics",
+          "sectionTitle": "Similarity Metrics",
+          "sectionIndex": 8,
+          "sectionOffset": 0.094,
+          "sectionSpan": 0.018,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072885755,
+          "updatedAt": 1794072885755
+        },
+        {
+          "id": "hmw6oovzhn898go",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "when vectors are normalized (unit length).",
+            "prefix": " Identical to cosine similarity ",
+            "suffix": " Faster to compute. OpenAI's emb"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7509,
+            "end": 7551,
+            "length": 25566
+          },
+          "section": "similarity-metrics",
+          "sectionTitle": "Similarity Metrics",
+          "sectionIndex": 8,
+          "sectionOffset": 0.408,
+          "sectionSpan": 0.031,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072913901,
+          "updatedAt": 1794072913901
+        },
+        {
+          "id": "hmw6opmeein8bo9",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Comparing texts of different lengths; most retrieval tasks",
+            "prefix": "en Avoid when Cosine similarity ",
+            "suffix": " Magnitude carries information D"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8024,
+            "end": 8082,
+            "length": 25566
+          },
+          "section": "similarity-metrics",
+          "sectionTitle": "Similarity Metrics",
+          "sectionIndex": 8,
+          "sectionOffset": 0.784,
+          "sectionSpan": 0.042,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072948134,
+          "updatedAt": 1794072948134
+        },
+        {
+          "id": "hmw6oq0lih6bc3f",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Comparing documents of wildly different lengths",
+            "prefix": "atial nearest-neighbor problems ",
+            "suffix": " Vector Databases and HNSW A bru"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8271,
+            "end": 8318,
+            "length": 25566
+          },
+          "section": "similarity-metrics",
+          "sectionTitle": "Similarity Metrics",
+          "sectionIndex": 8,
+          "sectionOffset": 0.965,
+          "sectionSpan": 0.034,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794072966534,
+          "updatedAt": 1794072966534
+        },
+        {
+          "id": "hmw6orpmiccxd4j",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Approximate Nearest Neighbor (ANN) algorithms",
+            "prefix": "ector databases solve this with ",
+            "suffix": ". The dominant algorithm is HNSW"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8566,
+            "end": 8611,
+            "length": 25566
+          },
+          "section": "vector-databases-and-hnsw",
+          "sectionTitle": "Vector Databases and HNSW",
+          "sectionIndex": 9,
+          "sectionOffset": 0.181,
+          "sectionSpan": 0.033,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073045626,
+          "updatedAt": 1794073045626
+        },
+        {
+          "id": "hmw6os12fh0qz52",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "HNSW (Hierarchical Navigable Small World):",
+            "prefix": "thms. The dominant algorithm is ",
+            "suffix": " Build a multi-layer graph of ve"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8639,
+            "end": 8681,
+            "length": 25566
+          },
+          "section": "vector-databases-and-hnsw",
+          "sectionTitle": "Vector Databases and HNSW",
+          "sectionIndex": 9,
+          "sectionOffset": 0.235,
+          "sectionSpan": 0.031,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073060455,
+          "updatedAt": 1794073060455
+        },
+        {
+          "id": "hmw6osxxd8v9k4q",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "approximate top-k results in O(\\log n) time instead of O(n)",
+            "prefix": "ly descending to refine Returns ",
+            "suffix": " HNSW trades a small accuracy lo"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8937,
+            "end": 8996,
+            "length": 25566
+          },
+          "section": "vector-databases-and-hnsw",
+          "sectionTitle": "Vector Databases and HNSW",
+          "sectionIndex": 9,
+          "sectionOffset": 0.453,
+          "sectionSpan": 0.043,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073103041,
+          "updatedAt": 1794073103041
+        },
+        {
+          "id": "hmw6ouakfuwt5e2",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Prototyping, local dev",
+            "prefix": "ltering 100M+ ChromaDB Embedded ",
+            "suffix": " 1M pgvector Postgres extension "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9562,
+            "end": 9584,
+            "length": 25566
+          },
+          "section": "vector-databases-and-hnsw",
+          "sectionTitle": "Vector Databases and HNSW",
+          "sectionIndex": 9,
+          "sectionOffset": 0.912,
+          "sectionSpan": 0.016,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073166079,
+          "updatedAt": 1794073166079
+        },
+        {
+          "id": "hmw6ov5b5dpgkdj",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "split documents into chunks and embed each one",
+            "prefix": "imilar to nothing specific. You ",
+            "suffix": ". Fixed-size chunking: split eve"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9875,
+            "end": 9921,
+            "length": 25566
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 10,
+          "sectionOffset": 0.126,
+          "sectionSpan": 0.03,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073205921,
+          "updatedAt": 1794073205921
+        },
+        {
+          "id": "hmw6ovebch221k6",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Fixed-size chunking:",
+            "prefix": "into chunks and embed each one. ",
+            "suffix": " split every N tokens with M-tok"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9923,
+            "end": 9943,
+            "length": 25566
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 10,
+          "sectionOffset": 0.157,
+          "sectionSpan": 0.013,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073217592,
+          "updatedAt": 1794073217592
+        },
+        {
+          "id": "hmw6ovi82gbxus5",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Sentence-based chunking:",
+            "prefix": "511, chunk 2 is tokens 462-973. ",
+            "suffix": " split at sentence boundaries, g"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10155,
+            "end": 10179,
+            "length": 25566
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 10,
+          "sectionOffset": 0.309,
+          "sectionSpan": 0.016,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073222658,
+          "updatedAt": 1794073222658
+        },
+        {
+          "id": "hmw6owcv6ujw3ms",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Better than fixed-size because you never cut a thought in half.",
+            "prefix": "at least one complete sentence. ",
+            "suffix": " Recursive chunking: try splitti"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10307,
+            "end": 10370,
+            "length": 25566
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 10,
+          "sectionOffset": 0.408,
+          "sectionSpan": 0.041,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073262370,
+          "updatedAt": 1794073262370
+        },
+        {
+          "id": "hmw6oxejo9ufuvo",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Recursive chunking:",
+            "prefix": "ou never cut a thought in half. ",
+            "suffix": " try splitting at the largest bo"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10371,
+            "end": 10390,
+            "length": 25566
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 10,
+          "sectionOffset": 0.449,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073311204,
+          "updatedAt": 1794073311204
+        },
+        {
+          "id": "hmw6oy6bwwu33ji",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "LangChain's RecursiveCharacterTextSplitter and it works well for mixed-format corpora",
+            "prefix": " Then character limits. This is ",
+            "suffix": ". Semantic chunking: embed each "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10557,
+            "end": 10642,
+            "length": 25566
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 10,
+          "sectionOffset": 0.571,
+          "sectionSpan": 0.055,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794073347212,
+          "updatedAt": 1794073347212
+        },
+        {
+          "id": "hmw6qz8vjk7xa7t",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "then group consecutive sentences whose embeddings are similar.",
+            "prefix": " chunking: embed each sentence, ",
+            "suffix": " When the embedding similarity d"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10684,
+            "end": 10746,
+            "length": 25566
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 10,
+          "sectionOffset": 0.654,
+          "sectionSpan": 0.04,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794076756399,
+          "updatedAt": 1794076756399
+        },
+        {
+          "id": "hmw6qzytbdsi9v5",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The sweet spot for most systems: 256-512 token chunks with 50-token overlap.",
+            "prefix": "Best Critical retrieval quality ",
+            "suffix": " Bi-Encoders vs Cross-Encoders A"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 11138,
+            "end": 11214,
+            "length": 25566
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 10,
+          "sectionOffset": 0.95,
+          "sectionSpan": 0.05,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794076790015,
+          "updatedAt": 1794076790015
+        },
+        {
+          "id": "hmw6r08xjlw6raz",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "embeds the query and documents independently, then compares vectors.",
+            "prefix": " vs Cross-Encoders A bi-encoder ",
+            "suffix": " Fast -- you embed the query onc"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 11258,
+            "end": 11326,
+            "length": 25566
+          },
+          "section": "bi-encoders-vs-cross-encoders",
+          "sectionTitle": "Bi-Encoders vs Cross-Encoders",
+          "sectionIndex": 11,
+          "sectionOffset": 0.049,
+          "sectionSpan": 0.077,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794076803127,
+          "updatedAt": 1794076803127
+        },
+        {
+          "id": "hmw6r15bzrbyscn",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The model is trained so that the first N dimensions capture the most important information, like a Russian nesting doll.",
+            "prefix": "upati et al., 2022) fixes this. ",
+            "suffix": " Truncating a 1536-d Matryoshka "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 12335,
+            "end": 12455,
+            "length": 25566
+          },
+          "section": "matryoshka-embeddings",
+          "sectionTitle": "Matryoshka Embeddings",
+          "sectionIndex": 12,
+          "sectionOffset": 0.343,
+          "sectionSpan": 0.173,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794076845119,
+          "updatedAt": 1794076845119
+        }
+      ]
+    },
+    "phases/11-llm-engineering/05-context-engineering": {
+      "kind": "lesson",
+      "title": "Context Engineering: Windows, Budgets, Memory, and Retrieval",
+      "url": "lesson.html?path=phases%2F11-llm-engineering%2F05-context-engineering",
+      "items": [
+        {
+          "id": "hmw6rdz2imyupvt",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Context engineering is the whole game",
+            "prefix": "Prompt engineering is a subset. ",
+            "suffix": ". A prompt is a string you type."
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 501,
+            "end": 538,
+            "length": 29468
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.274,
+          "sectionSpan": 0.023,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794077443530,
+          "updatedAt": 1794077443530
+        },
+        {
+          "id": "hmw6redlkfi9jux",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The best AI engineers in 2026 are context engineers.",
+            "prefix": "xamples, and the prompt itself. ",
+            "suffix": " They decide what goes in, what "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 752,
+            "end": 804,
+            "length": 29468
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.43,
+          "sectionSpan": 0.032,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794077462360,
+          "updatedAt": 1794077462360
+        },
+        {
+          "id": "hmw6rgbdgkfg7l5",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "A model with 128K tokens of context pays quadratic attention cost ( O(n^2) in vanilla transformers",
+            "prefix": "e linearly with context length. ",
+            "suffix": ", though most production models "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2243,
+            "end": 2341,
+            "length": 29468
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.237,
+          "sectionSpan": 0.04,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794077552788,
+          "updatedAt": 1794077552788
+        },
+        {
+          "id": "hmw6rgyuh97pwwy",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The \"Needle in a Haystack\" test shows that models struggle to find information placed in the middle of long contexts",
+            "prefix": "y, retrieval accuracy degrades. ",
+            "suffix": ". Research by Liu et al. (2023) "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2455,
+            "end": 2571,
+            "length": 29468
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.324,
+          "sectionSpan": 0.048,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794077583209,
+          "updatedAt": 1794077583209
+        },
+        {
+          "id": "hmw6s9r775x84v2",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Context engineering is the discipline of maximizing signal-to-noise ratio within the context window.",
+            "prefix": "ms a dumped 100K token context. ",
+            "suffix": " Every token you put in the wind"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 3075,
+            "end": 3175,
+            "length": 29468
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.58,
+          "sectionSpan": 0.041,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794078926323,
+          "updatedAt": 1794078926323
+        },
+        {
+          "id": "hmw6sax6s15vz7m",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "You cannot fit everything. You must choose.",
+            "prefix": "rectly accessible, but limited. ",
+            "suffix": " [diagram zoztqm] Context Window"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4239,
+            "end": 4282,
+            "length": 29468
+          },
+          "section": "the-context-window-is-a-scarce-resource",
+          "sectionTitle": "The Context Window is a Scarce Resource",
+          "sectionIndex": 4,
+          "sectionOffset": 0.192,
+          "sectionSpan": 0.061,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794078980740,
+          "updatedAt": 1794078980740
+        },
+        {
+          "id": "hmw6sbv8pshg454",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Models attend better to information at the beginning and end of the context",
+            "prefix": "finding in context engineering. ",
+            "suffix": ". Information in the middle gets"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4888,
+            "end": 4963,
+            "length": 29468
+          },
+          "section": "lost-in-the-middle",
+          "sectionTitle": "Lost-in-the-Middle",
+          "sectionIndex": 5,
+          "sectionOffset": 0.071,
+          "sectionSpan": 0.066,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794079024873,
+          "updatedAt": 1794079024873
+        },
+        {
+          "id": "hmw6schj4la5kdo",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "System prompt:",
+            "prefix": "rrent query) Context Components ",
+            "suffix": " sets the persona, constraints, "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 5957,
+            "end": 5971,
+            "length": 29468
+          },
+          "section": "context-components",
+          "sectionTitle": "Context Components",
+          "sectionIndex": 6,
+          "sectionOffset": 0.013,
+          "sectionSpan": 0.009,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794079053760,
+          "updatedAt": 1794079053760
+        },
+        {
+          "id": "hmw6scy9wpte9t8",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Keep it tight. Every word in the system prompt is repeated on every API call.",
+            "prefix": "ns and behavioral instructions. ",
+            "suffix": " Tool definitions: each tool add"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6190,
+            "end": 6267,
+            "length": 29468
+          },
+          "section": "context-components",
+          "sectionTitle": "Context Components",
+          "sectionIndex": 6,
+          "sectionOffset": 0.168,
+          "sectionSpan": 0.051,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794079075460,
+          "updatedAt": 1794079075460
+        },
+        {
+          "id": "hmw6sd7737q5gxn",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "each tool adds 50-200 tokens",
+            "prefix": "ery API call. Tool definitions: ",
+            "suffix": " (name, description, parameter s"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6286,
+            "end": 6314,
+            "length": 29468
+          },
+          "section": "context-components",
+          "sectionTitle": "Context Components",
+          "sectionIndex": 6,
+          "sectionOffset": 0.232,
+          "sectionSpan": 0.019,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794079087023,
+          "updatedAt": 1794079087023
+        },
+        {
+          "id": "hmw6sdgia2k8n42",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "only including tools relevant to the current query -- can reduce this by 60-80%.",
+            "prefix": "pens. Dynamic tool selection -- ",
+            "suffix": " Retrieved context: documents fr"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6457,
+            "end": 6537,
+            "length": 29468
+          },
+          "section": "context-components",
+          "sectionTitle": "Context Components",
+          "sectionIndex": 6,
+          "sectionOffset": 0.347,
+          "sectionSpan": 0.053,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794079099090,
+          "updatedAt": 1794079099090
+        },
+        {
+          "id": "hmw6v0f9cvimw4l",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "A 500K-line codebase is compressed into the 5-10 most relevant code blocks.",
+            "prefix": "ces go into the context window. ",
+            "suffix": " This is the pattern: embed ever"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 21988,
+            "end": 22063,
+            "length": 29468
+          },
+          "section": "dynamic-context-loading",
+          "sectionTitle": "Dynamic Context Loading",
+          "sectionIndex": 19,
+          "sectionOffset": 0.58,
+          "sectionSpan": 0.194,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794083529792,
+          "updatedAt": 1794083529792
+        },
+        {
+          "id": "hmw6uzmjt25w5pj",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Retrieval-Augmented Generation is context engineering formalized.",
+            "prefix": "ons. RAG as Context Engineering ",
+            "suffix": " Instead of stuffing knowledge i"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 22479,
+            "end": 22544,
+            "length": 29468
+          },
+          "section": "rag-as-context-engineering",
+          "sectionTitle": "RAG as Context Engineering",
+          "sectionIndex": 21,
+          "sectionOffset": 0.062,
+          "sectionSpan": 0.148,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794083492585,
+          "updatedAt": 1794083492585
+        },
+        {
+          "id": "hmw6v024coso74y",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The entire RAG pipeline -- chunking, embedding, retrieval, reranking -- exists to solve one problem: putting the right information in the context window.",
+            "prefix": "t them into the context window. ",
+            "suffix": " Ship It This lesson produces ou"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 22737,
+            "end": 22890,
+            "length": 29468
+          },
+          "section": "rag-as-context-engineering",
+          "sectionTitle": "RAG as Context Engineering",
+          "sectionIndex": 21,
+          "sectionOffset": 0.649,
+          "sectionSpan": 0.349,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794083512764,
+          "updatedAt": 1794083512764
+        }
+      ]
+    },
+    "phases/11-llm-engineering/06-rag": {
+      "kind": "lesson",
+      "title": "RAG (Retrieval-Augmented Generation)",
+      "url": "lesson.html?path=phases%2F11-llm-engineering%2F06-rag",
+      "items": [
+        {
+          "id": "hmw76xk39gf7i9t",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "RAG solves this by retrieving relevant documents and stuffing them into the prompt.",
+            "prefix": ", or last week's meeting notes. ",
+            "suffix": " It's the most deployed pattern "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 587,
+            "end": 670,
+            "length": 21307
+          },
+          "section": "lessonActionTitle",
+          "sectionTitle": "Act on this lesson",
+          "sectionIndex": 1,
+          "sectionOffset": 0.347,
+          "sectionSpan": 0.052,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794103551477,
+          "updatedAt": 1794103551477
+        },
+        {
+          "id": "hmw76yjw7orjr6g",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Fine-tuning costs thousands of dollars in compute.",
+            "prefix": "works but has serious problems. ",
+            "suffix": " The model becomes stale the mom"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 2158,
+            "end": 2208,
+            "length": 21307
+          },
+          "section": "the-problem",
+          "sectionTitle": "The Problem",
+          "sectionIndex": 2,
+          "sectionOffset": 0.281,
+          "sectionSpan": 0.026,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794103597879,
+          "updatedAt": 1794103597879
+        },
+        {
+          "id": "hmw771ie1o8p2xt",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Updated in minutes by re-indexing docs",
+            "prefix": "Freshness Stale until retrained ",
+            "suffix": " Auditability Cannot trace answe"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4265,
+            "end": 4303,
+            "length": 21307
+          },
+          "section": "why-rag-beats-fine-tuning",
+          "sectionTitle": "Why RAG Beats Fine-Tuning",
+          "sectionIndex": 5,
+          "sectionOffset": 0.2,
+          "sectionSpan": 0.047,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794103735897,
+          "updatedAt": 1794103735897
+        },
+        {
+          "id": "hmw7779ewvhw0bx",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "For factual knowledge retrieval, RAG wins every time.",
+            "prefix": "hieved through prompting alone. ",
+            "suffix": " Embedding Models An embedding m"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4856,
+            "end": 4909,
+            "length": 21307
+          },
+          "section": "why-rag-beats-fine-tuning",
+          "sectionTitle": "Why RAG Beats Fine-Tuning",
+          "sectionIndex": 5,
+          "sectionOffset": 0.933,
+          "sectionSpan": 0.066,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104004200,
+          "updatedAt": 1794104004200
+        },
+        {
+          "id": "hmw77915xqe080i",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "An embedding model converts text into a dense vector.",
+            "prefix": "ns every time. Embedding Models ",
+            "suffix": " Similar texts produce vectors t"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 4927,
+            "end": 4980,
+            "length": 21307
+          },
+          "section": "embedding-models",
+          "sectionTitle": "Embedding Models",
+          "sectionIndex": 6,
+          "sectionOffset": 0.013,
+          "sectionSpan": 0.039,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104086821,
+          "updatedAt": 1794104086821
+        },
+        {
+          "id": "hmw77bt20bz3pl6",
+          "lang": "en",
+          "color": "yellow",
+          "note": "Term Frequency–Inverse Document Frequency",
+          "quote": {
+            "exact": "TF-IDF",
+            "prefix": "dding using TF-IDF. Not because ",
+            "suffix": " is what production systems use,"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6099,
+            "end": 6105,
+            "length": 21307
+          },
+          "section": "embedding-models",
+          "sectionTitle": "Embedding Models",
+          "sectionIndex": 6,
+          "sectionOffset": 0.885,
+          "sectionSpan": 0.004,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104216280,
+          "updatedAt": 1794104254069
+        },
+        {
+          "id": "hmw77e7ju64jkyr",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Cosine similarity:",
+            "prefix": "sure similarity? Three options: ",
+            "suffix": " the cosine of the angle between"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6337,
+            "end": 6355,
+            "length": 21307
+          },
+          "section": "vector-similarity",
+          "sectionTitle": "Vector Similarity",
+          "sectionIndex": 7,
+          "sectionOffset": 0.085,
+          "sectionSpan": 0.018,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104328378,
+          "updatedAt": 1794104328378
+        },
+        {
+          "id": "hmw77e58z0gyzgk",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Dot product:",
+            "prefix": "a \\rVert \\cdot \\lVert b \\rVert} ",
+            "suffix": " the raw inner product. Larger v"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6633,
+            "end": 6645,
+            "length": 21307
+          },
+          "section": "vector-similarity",
+          "sectionTitle": "Vector Similarity",
+          "sectionIndex": 7,
+          "sectionOffset": 0.388,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104325395,
+          "updatedAt": 1794104325395
+        },
+        {
+          "id": "hmw77e3p8fix4h7",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "L2 (Euclidean) distance:",
+            "prefix": "rm{dot}}(a, b) = \\sum_i a_i b_i ",
+            "suffix": " straight-line distance in the v"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 6833,
+            "end": 6857,
+            "length": 21307
+          },
+          "section": "vector-similarity",
+          "sectionTitle": "Vector Similarity",
+          "sectionIndex": 7,
+          "sectionOffset": 0.593,
+          "sectionSpan": 0.025,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104323388,
+          "updatedAt": 1794104323388
+        },
+        {
+          "id": "hmw77fgqlx153up",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "When someone says \"vector search,\" they almost always mean cosine similarity.",
+            "prefix": "use it normalizes by magnitude. ",
+            "suffix": " Chunking Strategies Documents a"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7152,
+            "end": 7229,
+            "length": 21307
+          },
+          "section": "vector-similarity",
+          "sectionTitle": "Vector Similarity",
+          "sectionIndex": 7,
+          "sectionOffset": 0.92,
+          "sectionSpan": 0.079,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104386941,
+          "updatedAt": 1794104386941
+        },
+        {
+          "id": "hmw77fmw4ttfwyh",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Fixed-size chunking:",
+            "prefix": "nd embed each chunk separately. ",
+            "suffix": " split every N tokens. Simple an"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7462,
+            "end": 7482,
+            "length": 21307
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 8,
+          "sectionOffset": 0.149,
+          "sectionSpan": 0.013,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104394916,
+          "updatedAt": 1794104394916
+        },
+        {
+          "id": "hmw77fphb5qf2ax",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Semantic chunking:",
+            "prefix": "entence at an unlucky boundary. ",
+            "suffix": " split at natural boundaries. Pa"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7710,
+            "end": 7728,
+            "length": 21307
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 8,
+          "sectionOffset": 0.308,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104398271,
+          "updatedAt": 1794104398271
+        },
+        {
+          "id": "hmw77fs10r114ix",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Recursive chunking:",
+            "prefix": " but produces better retrieval. ",
+            "suffix": " try to split at the largest bou"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 7900,
+            "end": 7919,
+            "length": 21307
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 8,
+          "sectionOffset": 0.431,
+          "sectionSpan": 0.012,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104401572,
+          "updatedAt": 1794104401572
+        },
+        {
+          "id": "hmw77h0q07myd7l",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "This is the LangChain RecursiveCharacterTextSplitter approach and it works well in practice.",
+            "prefix": ", split at sentence boundaries. ",
+            "suffix": " Chunk size matters more than pe"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8111,
+            "end": 8203,
+            "length": 21307
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 8,
+          "sectionOffset": 0.566,
+          "sectionSpan": 0.059,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104459496,
+          "updatedAt": 1794104459496
+        },
+        {
+          "id": "hmw77hgh8sa8tfc",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Most production RAG systems use 256-512 token chunks with 50-token overlap. Anthropic's RAG guidelines recommend this range.",
+            "prefix": " focused enough to be relevant. ",
+            "suffix": " Vector Databases Once you have "
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8661,
+            "end": 8785,
+            "length": 21307
+          },
+          "section": "chunking-strategies",
+          "sectionTitle": "Chunking Strategies",
+          "sectionIndex": 8,
+          "sectionOffset": 0.92,
+          "sectionSpan": 0.08,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104479916,
+          "updatedAt": 1794104479916
+        },
+        {
+          "id": "hmw77hrfo03vtdz",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Local development, small deployments",
+            "prefix": " datasets Chroma Lightweight DB ",
+            "suffix": " Pinecone Managed service Produc"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 8993,
+            "end": 9029,
+            "length": 21307
+          },
+          "section": "vector-databases",
+          "sectionTitle": "Vector Databases",
+          "sectionIndex": 9,
+          "sectionOffset": 0.255,
+          "sectionSpan": 0.044,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104494116,
+          "updatedAt": 1794104494116
+        },
+        {
+          "id": "hmw77iocj2x9dbb",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Production systems use approximate nearest neighbor (ANN) algorithms like HNSW to search millions of vectors in milliseconds.",
+            "prefix": "00 vectors before getting slow. ",
+            "suffix": " The Full Pipeline [diagram gk8d"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9473,
+            "end": 9598,
+            "length": 21307
+          },
+          "section": "vector-databases",
+          "sectionTitle": "Vector Databases",
+          "sectionIndex": 9,
+          "sectionOffset": 0.845,
+          "sectionSpan": 0.154,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104536771,
+          "updatedAt": 1794104536771
+        },
+        {
+          "id": "hmw77jwlfmuxl6f",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "The indexing phase runs once per document (or when documents update).",
+            "prefix": "ith chunks LLM generates answer ",
+            "suffix": " The querying phase runs on ever"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9834,
+            "end": 9903,
+            "length": 21307
+          },
+          "section": "the-full-pipeline",
+          "sectionTitle": "The Full Pipeline",
+          "sectionIndex": 10,
+          "sectionOffset": 0.505,
+          "sectionSpan": 0.148,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104594115,
+          "updatedAt": 1794104594115
+        },
+        {
+          "id": "hmw77jz3ybcqxh3",
+          "lang": "en",
+          "color": "green",
+          "note": "",
+          "quote": {
+            "exact": "The querying phase runs on every user request.",
+            "prefix": "ent (or when documents update). ",
+            "suffix": " In production, indexing might p"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 9904,
+            "end": 9950,
+            "length": 21307
+          },
+          "section": "the-full-pipeline",
+          "sectionTitle": "The Full Pipeline",
+          "sectionIndex": 10,
+          "sectionOffset": 0.656,
+          "sectionSpan": 0.099,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104597374,
+          "updatedAt": 1794104597374
+        },
+        {
+          "id": "hmw77nn0r8egqhw",
+          "lang": "en",
+          "color": "yellow",
+          "note": "",
+          "quote": {
+            "exact": "Most production RAG systems use these parameters:",
+            "prefix": "in under a second. Real Numbers ",
+            "suffix": " k = 5 to 10 retrieved chunks pe"
+          },
+          "originalExact": "",
+          "originalQuote": null,
+          "position": {
+            "start": 10077,
+            "end": 10126,
+            "length": 21307
+          },
+          "section": "real-numbers",
+          "sectionTitle": "Real Numbers",
+          "sectionIndex": 11,
+          "sectionOffset": 0.016,
+          "sectionSpan": 0.06,
+          "status": "anchored",
+          "review": "",
+          "confidence": 1,
+          "orphanHash": "",
+          "conflictOf": "",
+          "createdAt": 1794104768331,
+          "updatedAt": 1794104768331
+        }
+      ]
+    }
+  }
+}
